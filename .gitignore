@@ -1,0 +1,8 @@
+submission.zip
+AB_NYC_2019.csv
+python/
+udacity-git-course/
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
